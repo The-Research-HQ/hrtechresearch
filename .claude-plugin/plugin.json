@@ -1,0 +1,13 @@
+{
+  "name": "hrtechresearch",
+  "displayName": "HR Tech Research",
+  "version": "1.1.0",
+  "description": "Sourced records on HR software from HR Tech Research: shortlist and compare products, estimate costs and prepare sales calls. Includes templates for onboarding, offboarding, open enrollment and reviews.",
+  "author": {
+    "name": "The Research HQ",
+    "email": "editors@theresearchhq.com"
+  },
+  "homepage": "https://hrtechresearch.com/tools/mcp-server/",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://hrtechresearch.com/privacy/"
+}

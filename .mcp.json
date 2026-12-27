@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hrtechresearch": {
+      "type": "http",
+      "url": "https://hrtechresearch.com/mcp"
+    }
+  }
+}
